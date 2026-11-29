@@ -28,7 +28,7 @@ information the game handles, why, and the choices you have.</p>
   <tr><td>Nickname, avatar, country (all chosen by you), scores and race recordings</td><td>Shown to other players in online matches and ranked races</td><td>Google Firebase</td></tr>
   <tr><td>Google account ID, name and email (only if you sign in)</td><td>Cloud save of your progress</td><td>Google Firebase</td></tr>
   <tr><td>Game events, device info, crash reports</td><td>To understand how the game is played and to fix crashes</td><td>Google Firebase Analytics and Crashlytics</td></tr>
-  <tr><td>Advertising ID, device info, approximate location from IP address</td><td>To show and measure ads</td><td>Google AdMob</td></tr>
+  <tr><td>Advertising ID, device info, approximate location from IP address</td><td>To show and measure ads</td><td>Google AdMob, Unity Ads</td></tr>
   <tr><td>Purchase confirmations</td><td>To deliver what you bought</td><td>Google Play</td></tr>
 </table>
 
@@ -60,14 +60,16 @@ use an app instance ID and collect device information such as the phone model, A
 region. This data is not used to identify you. How Google uses this data:
 <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
-<h2>Advertising (Google AdMob)</h2>
-<p>The game shows ads from Google AdMob: a short ad between some runs, and optional videos you can choose to watch for a
+<h2>Advertising (Google AdMob and Unity Ads)</h2>
+<p>The game shows ads from Google AdMob, and from Unity Ads when AdMob has no ad ready: a short ad between some runs, and optional videos you can choose to watch for a
 reward (coins, a ticket, a second chance). To show and measure ads, AdMob may collect your device's advertising ID,
 approximate location (from your IP address), device information and how you interact with ads. In the European Economic
 Area, the UK and Switzerland you are asked for consent first, and you can change your choice at any time with
 <strong>Settings → Ad privacy choices</strong>. You can reset or delete your advertising ID, or opt out of personalised ads,
 in your Android settings (Settings → Privacy → Ads). How Google uses this data:
 <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
+Unity Ads collects the same kinds of data for the same purpose and follows the choice you made in the consent form; how
+Unity uses this data: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</a>.
 Players who buy "Remove Ads" see no ads.</p>
 
 <h2>Reminders (notifications)</h2>
